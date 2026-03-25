@@ -1,0 +1,34 @@
+{
+  "folders": [
+    {
+      "name": "ROOT",
+      "path": "."
+    },
+    {
+      "name": "limit-order-contracts",
+      "path": "projects/limit-order-contracts"
+    },
+    {
+      "name": "limit-order-frontend",
+      "path": "projects/limit-order-frontend"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "projects/": true
+    },
+    "jest.disabledWorkspaceFolders": ["ROOT", "projects"],
+    "dotenv.enableAutocloaking": false
+  },
+  "extensions": {
+    "recommendations": ["joshx.workspace-terminals"]
+  },
+  
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": []
+  },
+  "launch": {
+    "configurations": []
+  }
+  }
